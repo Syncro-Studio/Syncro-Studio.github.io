@@ -1,1 +1,1 @@
-# Syncro-Studio.github.io
+# Syncro Studio website
